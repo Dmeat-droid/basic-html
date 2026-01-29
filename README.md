@@ -1,7 +1,7 @@
 # HTML Documentation
 
 ## Overview
-This directory contains basic HTML files.
+This directory contains basic HTML files. Inspired by [roadmap.sh](https://roadmap.sh/projects/basic-html-website)
 
 ## Contents
 - HTML fundamentals
